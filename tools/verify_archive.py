@@ -45,6 +45,14 @@ with ThreadPoolExecutor(max_workers=8) as executor:
 link_count=0
 known={r['published_path'] for r in rows if r['published_path']}
 known.update(editorial_known)
+supplement = root / 'december'
+for line in (supplement / 'SHA256SUMS').read_text(encoding='utf-8').splitlines():
+    expected, name = line.split('  ', 1)
+    path = supplement / name
+    if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != expected:
+        errors.append('December checksum mismatch: ' + name)
+    known.add('december/' + name)
+known.add('december/SHA256SUMS')
 known.add('catalog/EXPORT-VERIFICATION.json')
 known.update(p.relative_to(root).as_posix() for p in root.glob('*.md'))
 known.update(p.relative_to(root).as_posix() for p in (root/'catalog').glob('*') if p.is_file())
@@ -59,14 +67,14 @@ actual_research=set()
 for base,dirs,files in os.walk(root/'research'):
     actual_research.update((Path(base)/name).relative_to(root).as_posix() for name in files)
 for unexpected in sorted(actual_research-{r['published_path'] for r in rows if r['published_path']}-editorial_known): errors.append(unexpected+': undeclared research file')
-for p in docs:
+for p in docs + [supplement / 'README.md']:
     for target in re.findall(r'\]\(([^)]+)\)',p.read_text(encoding='utf-8')):
         if target.startswith(('https:','http:','#','mailto:')): continue
         target=unquote(target.split('#')[0])
         normalized=Path(os.path.normpath(p.parent/target)).relative_to(root).as_posix()
         if normalized not in known and normalized not in known_dirs: errors.append(p.relative_to(root).as_posix()+': missing link '+target)
         link_count+=1
-receipt={'passed':not errors,'research_files_verified':checked,'editorial_files_verified':editorial_checked,'compressed_files_verified':decompressed,'generated_links_checked':link_count,'errors':errors,'scope':'Original archive integrity, declared editorial guides, and generated navigation only; historical research checks were not rerun.'}
+receipt={'passed':not errors,'research_files_verified':checked,'editorial_files_verified':editorial_checked,'compressed_files_verified':decompressed,'generated_links_checked':link_count,'errors':errors,'scope':'Original archive integrity, December packages, declared editorial guides, and generated navigation; historical research checks were not rerun.'}
 (root/'catalog/EXPORT-VERIFICATION.json').write_text(json.dumps(receipt,indent=2),encoding='utf-8')
 print(json.dumps(receipt,indent=2))
 raise SystemExit(0 if not errors else 1)

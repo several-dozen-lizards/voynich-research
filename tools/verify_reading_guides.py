@@ -33,6 +33,7 @@ for r in editorial:
     data=(root/r['path']).read_bytes()
     if hashlib.sha256(data).hexdigest()!=r['sha256']: errors.append(r['path']+': editorial hash mismatch')
     if hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()!=r['git_blob']: errors.append(r['path']+': editorial Git identity mismatch')
+if (root / 'december/README.md').is_file(): known.add('december/README.md')
 docs=[root/r['path'] for r in editorial if r['path'].endswith('.md')]+[root/'README.md',root/'GLOSSARY.md']
 for p in docs:
     for target in re.findall(r'\]\(([^)]+)\)',p.read_text(encoding='utf-8')):

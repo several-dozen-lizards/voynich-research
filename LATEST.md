@@ -1,5 +1,7 @@
 # Latest recorded work and limits
 
+**[December 2026 supplement](december/README.md)** covers the model experiments, word boundaries and drawing interruptions through Phase M, Ring and Crossings. The November snapshot follows.
+
 This page is a reading guide to the retained owning reports, not a new analysis. The source reports and run receipts take precedence over this summary. Snapshot: 7 November 2026.
 
 ## JX paragraph and reading-robustness work

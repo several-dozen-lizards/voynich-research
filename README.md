@@ -1,5 +1,7 @@
 # Voynich research archive
 
+**[December 2026 supplement](december/README.md)** covers the model experiments, word boundaries and drawing interruptions through Phase M, Ring and Crossings. The November snapshot follows.
+
 Research notes, experiments, code, checks, controls, findings, failures, and source records from the Voynich workspace, collected on 7 November 2026. This archive does not establish a decipherment, translation, language identification, or historical mechanism.
 
 ## Plain-English summary
