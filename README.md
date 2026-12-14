@@ -1,6 +1,24 @@
 # Voynich research archive
 
-**[December 2026 supplement](december/README.md)** covers the model experiments, word boundaries and drawing interruptions through Phase M, Ring and Crossings. The November snapshot follows.
+## What we’ve learned so far · December 2026
+
+**When a plant drawing interrupts a line, the first word on the other side stands out.** In Takahashi’s transcription (IT), we examined 549 breaks on herbal lines that continued a paragraph. Of the first words after those breaks, 249 contained a sign written as `k`, `t`, `p` or `f` in transcription. **Zero began with one.** Where we could follow the line one word farther, those initials returned in 36 of 405 cases (8.9%).
+
+The other transcription (ZL) gives us a clue about what changes. Take spellings like `toldy`, `ytoldy`, `otoldy` and `qotoldy`. Among words in this family of patterns, a bare `k` or `t` started 33 of 141 words just before a drawing, **1 of 210** immediately after it, and 32 of 126 one word later. A model also got better at guessing missing initials on unfamiliar pages when we told it where the drawing was. (*Ring*, *Phase M*)
+
+**What can the pictures tell us?** Words near drawing breaks helped predict whether a page showed a flower-like head. Pinning a particular word to a flower, stem, leaf or root proved much harder. On unfamiliar leaves, the strongest clue to which part was beside the text was simply how far down the page it appeared. (*Graft*, *Crossings*)
+
+[Browse the 27 archived December studies and download the reports](december/README.md)
+
+### Preliminary results beyond the current archive
+
+- **Across a space.** Knowing how the next word begins helps predict whether the previous one ends in `l` or `r`. When we hid both pieces, predicting them together gave a small improvement for some combinations, especially the four beginnings above. It barely helped with `ch` versus `sh`. (*Phases N–O*)
+- **Across a page.** Given 20 first paragraphs and 20 second paragraphs from herbal pages grouped by handwriting and language variety, shared vocabulary reunited about 3½ pairs per round, versus one by chance. Recovering the order of four passages from the same page was much harder. (*Bindery*, *Fields*)
+- **Can we undo the spelling changes?** We deliberately altered words at drawing breaks so we could check the answers. One reconstruction method restored 998 of 1,050 altered English words. On Voynich text it restored just 7 of 119 and spoiled 30 words that were already correct. (*Palimpsest*)
+
+That last experiment puts a limit on what we can read back into the manuscript. Knowing which spellings are unusual after a drawing still leaves several possibilities for what the writer might have put there without it. Even the repeated label `otoldy` still lacks a secure identification. The two transcriptions record the same manuscript, and these studies revisit many of the same pages.
+
+## November 2026 archive
 
 Research notes, experiments, code, checks, controls, findings, failures, and source records from the Voynich workspace, collected on 7 November 2026. This archive does not establish a decipherment, translation, language identification, or historical mechanism.
 
