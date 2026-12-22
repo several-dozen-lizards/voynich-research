@@ -9,7 +9,7 @@ These studies revisit overlapping pages. IT and ZL are readings of the same manu
 
 Three large ZIPs come in numbered parts. Download all parts for the study into one folder. Open the .001 file with 7-Zip to extract it, or download [join.py](join.py) and [packages.sha256](packages.sha256) into that folder and run `python join.py` to rebuild and verify the ZIP. Keep the original filenames.
 
-Click a study to open its ZIP on GitHub, then choose **Download raw file**. Extract the ZIP and open the listed report locally. Each package includes the supplied scripts and outputs. Follow the local README for input files and dependencies.
+Click a study to open its ZIP on GitHub, then choose **Download raw file**. Extract the ZIP and open the listed report locally. The original 27 packages include the supplied scripts and outputs. Later extracts are marked below. Follow the local README for input files and dependencies.
 
 [Research plan](Voynich-Neuroanatomy.md) · [File inventory and exclusions](inventory.tsv) · [Rights](../RIGHTS.md)
 
@@ -54,6 +54,32 @@ Click a study to open its ZIP on GitHub, then choose **Download raw file**. Extr
 | [Ring.zip](Ring.zip) | Initial signs after a break · `Ring/Ring.html` |
 | [Graft.zip](Graft.zip) | Drawing breaks and page features · `Graft/Graft.html` |
 | Crossings [.001](Crossings.zip.001) [.002](Crossings.zip.002) | Flower or stem? · `Crossings/Crossings.html` |
+
+## Spelling, repetition and illustrated entries
+
+| Study | Where to start |
+|---|---|
+| [Palimpsest.zip](Palimpsest.zip) | Open `Palimpsest/Palimpsest.html` offline. Compare the English and manuscript controls in `sanity.log`. On the unaltered Voynich control, the method introduced 19 errors. Treat proposed spellings as possibilities. |
+| [Physic.zip](Physic.zip) · selected studies | Read `Physic/README.md`, then `five.log` and `semantic.log`. Matching endings in five-word runs were compatible with chance. Label length predicted two transcription categories better than letter sequences did. |
+
+Palimpsest retains the original instructions. Restore the two scans, both transcriptions and the Gutenberg text from the cited sources before checking `inputs.sha256` or rebuilding. The Physic extract includes the word-run and illustrated-entry analyses, with a new reading guide. Its combined viewer and other experiments are omitted. The inventory marks omitted source members as `held`.
+
+## Standalone reports
+
+These four ZIPs each contain one original HTML report. Download, extract and open locally. The accompanying code and source packages were unavailable. The [follow-up notes](FOLLOWUPS.md) also cover studies for which only a written account was available.
+
+| Report | What to look for |
+|---|---|
+| [Phase N](N.zip) | `N/Voynich-N.html` compares the end of one word with the start of the next. Try the two examples on f104r. |
+| [Axis](Axis.zip) | `Axis/Axis.html` compares circles on the Rosettes foldout and follows one into the zodiac. Directions refer to the displayed image. |
+| [Passages](Passages.zip) | `Passages/Passages.html` shows the position of `otchdy otoldy` near the pointed roofs and compares the pharmaceutical material. |
+| [Thereto](Thereto.zip) | `Thereto/Thereto.html` explores seven line endings and asks whether an earlier expression provides a plausible referent. |
+
+## Manuscript comparisons
+
+[Comparisons.zip](Comparisons.zip) · December 22. Open `Comparisons/Kassel.html` for the parallel between Kassel 4° Ms. med. 10, 7v and Beinecke MS 408, 116v. Open `Comparisons/Folios.html` for an independent zoom on each of seven Yale pages. The plates and detail crops are embedded. Whole leaves load from the holding libraries over the internet. Original viewer sources are included separately.
+
+A separate notation check found no EVA `x` among 76 astronomical star labels and 299 zodiac labels in the recorded ZL sample. The candidate `rokaix` on f105v belongs to a star-marked paragraph. A star beside a paragraph and a label naming a star are different kinds of evidence. The count comes from project notes and has not been independently rerun. The Latin-looking marks on 116v also need their own paleographic assessment.
 
 ## Archive scope
 

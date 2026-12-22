@@ -8,15 +8,23 @@ The other transcription (ZL) gives us a clue about what changes. Take spellings 
 
 **What can the pictures tell us?** Words near drawing breaks helped predict whether a page showed a flower-like head. Pinning a particular word to a flower, stem, leaf or root proved much harder. On unfamiliar leaves, the strongest clue to which part was beside the text was simply how far down the page it appeared. (*Graft*, *Crossings*)
 
-[Browse the 27 archived December studies and download the reports](december/README.md)
+**Can we undo the spelling changes?** We deliberately altered words at drawing breaks so we could check the answers. One reconstruction method restored 998 of 1,050 altered English words. On Voynich text it restored just 7 of 119 and spoiled 30 words that were already correct. (*Palimpsest*)
 
-### Preliminary results beyond the current archive
+**Do five-word groups come full circle?** After setting aside the four leaves where we first noticed the pattern, we found matching beginnings and endings in 2 of 17 qualifying runs in IT and 2 of 14 in ZL. Shuffling the words within runs produced at least that many matches about 30% and 18% of the time, respectively. That leaves little evidence for a special five-word rule. (*Physic*, selected studies)
+
+[Browse 34 December downloads and the follow-up notes](december/README.md)
+
+**A clue in the margin.** The [December 22 comparisons](december/README.md#manuscript-comparisons) put the note on f116v beside a passage about detention on Kassel 7v. The resemblance is worth examining even if the note and the main text served different purposes.
+
+### Later experiments and their limits
+
+Phase N, Axis, Passages and Thereto are available as standalone reports in the [December guide](december/README.md#standalone-reports). The [follow-up notes](december/FOLLOWUPS.md) cover further work through Phase W and Rosetta XIX. Results without supporting files remain preliminary.
 
 - **Across a space.** Knowing how the next word begins helps predict whether the previous one ends in `l` or `r`. When we hid both pieces, predicting them together gave a small improvement for some combinations, especially the four beginnings above. It barely helped with `ch` versus `sh`. (*Phases N–O*)
 - **Across a page.** Given 20 first paragraphs and 20 second paragraphs from herbal pages grouped by handwriting and language variety, shared vocabulary reunited about 3½ pairs per round, versus one by chance. Recovering the order of four passages from the same page was much harder. (*Bindery*, *Fields*)
-- **Can we undo the spelling changes?** We deliberately altered words at drawing breaks so we could check the answers. One reconstruction method restored 998 of 1,050 altered English words. On Voynich text it restored just 7 of 119 and spoiled 30 words that were already correct. (*Palimpsest*)
+- **Across a word.** On f80v.40, the sequence `ol chedy qotal olchedy` looks like two pieces followed by their combination. Outside leaf 80 the same exact pattern with `qotal` never recurred in the eligible windows in either reading. That failed prediction matters before assigning any meaning to the word. (*Joining*)
 
-That last experiment puts a limit on what we can read back into the manuscript. Knowing which spellings are unusual after a drawing still leaves several possibilities for what the writer might have put there without it. Even the repeated label `otoldy` still lacks a secure identification. The two transcriptions record the same manuscript, and these studies revisit many of the same pages.
+Knowing which spellings are unusual after a drawing still leaves several possibilities for what the writer might have put there without it. Even the repeated label `otoldy` still lacks a secure identification. The two transcriptions record the same manuscript, and these studies revisit many of the same pages.
 
 ## November 2026 archive
 

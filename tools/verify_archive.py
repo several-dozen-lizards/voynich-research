@@ -67,7 +67,7 @@ actual_research=set()
 for base,dirs,files in os.walk(root/'research'):
     actual_research.update((Path(base)/name).relative_to(root).as_posix() for name in files)
 for unexpected in sorted(actual_research-{r['published_path'] for r in rows if r['published_path']}-editorial_known): errors.append(unexpected+': undeclared research file')
-for p in docs + [supplement / 'README.md']:
+for p in docs + sorted(supplement.glob('*.md')):
     for target in re.findall(r'\]\(([^)]+)\)',p.read_text(encoding='utf-8')):
         if target.startswith(('https:','http:','#','mailto:')): continue
         target=unquote(target.split('#')[0])

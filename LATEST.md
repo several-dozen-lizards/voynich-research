@@ -1,6 +1,6 @@
 # Latest recorded work and limits
 
-**[December 2026 supplement](december/README.md)** covers the model experiments, word boundaries and drawing interruptions through Phase M, Ring and Crossings. The November snapshot follows.
+**[December 2026 supplement](december/README.md)** covers the model experiments, word boundaries and drawing interruptions through Phase M, Ring and Crossings, plus the Palimpsest spelling controls and selected Physic studies of word sequences and illustrated entries. Phase N, Axis, Passages and Thereto have standalone HTML reports. [Follow-up notes](december/FOLLOWUPS.md) distinguish those files from preliminary results through Phase W and Rosetta XIX, including Phase O, Bindery and Fields. The November snapshot follows.
 
 This page is a reading guide to the retained owning reports, not a new analysis. The source reports and run receipts take precedence over this summary. Snapshot: 7 November 2026.
 
