@@ -51,6 +51,10 @@ Spacing matters, especially with single signs. On f89r2.28 IT has `o.r.ain.or`, 
 
 **Source check.** We checked these passages, f80v.16, .24 and .31, and the spelling `qochedy` directly against the IT and ZL inputs listed in the [Palimpsest inventory](inventory.tsv). Both give `cheodal.qochedy.qokaiin` on f106r.20. IT also has `qochedy` on f111r.22. Neither input contains the literal dot-separated sequence `qo.che.dy.qochedy` within a line. The proposed split is illustrative.
 
+### Can a result become an ingredient?
+
+The [December 22 reuse count](FORMULA-REUSE.md) checks whether a joined form reappears as an entire component in another matching passage. It counts links in both directions and distinguishes the four-word pattern from cases without an intervening word. This is a new scan of the transcriptions, separate from the earlier page-order experiment below.
+
 ### Which comes first?
 
 Bread compared separate and joined forms involving `ol`. For each page and second component, it took the first occurrence of each spelling. If these were consistently instructions to make a product, we might expect the separate pieces to appear first.

@@ -24,6 +24,14 @@ The **meaning** is harder to pin down. Line 16 on f80v reads in part `qotar dy q
 
 [See the side-by-side examples, the order test and the artificial recipe books](december/FOLLOWUPS.md#could-a-word-be-a-formula) · [Read the wider Rosetta investigation](december/FOLLOWUPS.md#the-rosetta-sequence-through-xix)
 
+### Does one formula’s “result” become another’s “ingredient”?
+
+**Yes for the spelling `ol`.** In both readings, `o l r ol` on f111v.18 ends with the exact form that starts `ol chedy qotal olchedy` on f80v.40. We checked every eligible four-word window in the numbered paragraph lines. Of the distinct results in the pattern `A B X AB`, **1 of 5 in IT and 1 of 4 in ZL** occurred as a whole ingredient in another match. Both point to that same example.
+
+Allow the joined form to follow its parts immediately (`A B AB`), and a second example appears in both readings, `ol kain olkain` on f81v.2. Both uses come **before** the apparent construction of `ol` in page order. That makes a useful distinction between a word built from reusable parts and a sequence of instructions to make something.
+
+Every link depends on accepting single-letter pieces such as `o` and `l`. The spelling `ol` itself occurs more than 500 times in each sample. [See every link, the IT-only forward example, and the reproducible count](december/FORMULA-REUSE.md).
+
 ### Five ways we’ve tested the idea
 
 The ZIP links lead to reports stored in this repository. Download and extract each ZIP, then open the HTML file. The linked notes summarize experiments whose full packages aren’t here.

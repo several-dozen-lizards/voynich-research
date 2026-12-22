@@ -5,6 +5,8 @@ Start with **Ring**. In the IT reading of herbal lines after the paragraph opene
 
 These studies revisit overlapping pages. IT and ZL are readings of the same manuscript. The December study called Ring concerns interruptions in lines of text, separate from November’s circular writing experiments.
 
+**December 22 · [Can a result become an ingredient?](FORMULA-REUSE.md)** Follow the written forms from one passage to another, compare the two readings and reproduce the count.
+
 ## Reading guide
 
 Three large ZIPs come in numbered parts. Download all parts for the study into one folder. Open the .001 file with 7-Zip to extract it, or download [join.py](join.py) and [packages.sha256](packages.sha256) into that folder and run `python join.py` to rebuild and verify the ZIP. Keep the original filenames.
