@@ -30,9 +30,45 @@ These notes summarize the December 13–14 project records. The [download guide]
 
 **Direction and reference.** Downstream, Between, Transformations, Grammar and Thereto compared neighboring forms, changes across spaces and repeated passage structures. Thereto asks whether line-final `ytam` could refer back to something. Its seven examples leave several interpretations open. The name of the report is a hypothesis.
 
+Joining separately compared neighboring signs on f57v with combinations elsewhere. The outer band stood out in the reported permutations, while the other bands did not. Few pairs qualified, several bands were examined and the transcription affects which signs count as separate. A teaching diagram remains conjecture.
+
+## Could a word be a formula?
+
+*BetweenWords, Bread and Joining · Rosetta XVII–XIX.* The bread analogy asks whether the writer might show a relationship by putting signs together. Imagine separate signs for flour and water, then a joined form for dough. Neither ingredient nor product is a proposed translation.
+
+### What the pages show
+
+In the pattern `A B X AB`, the last word is the exact spelling of the first two put together. The intervening word `X` is free to vary. These four examples appear in both the Zandbergen–Landini (ZL) and Takahashi (IT) transcriptions.
+
+| Location | A | B | X | AB |
+|---|---|---|---|---|
+| f49r.10 | `sho` | `r` | `choiin` | `shor` |
+| f68v2.2 | `dal` | `dy` | `sheetey` | `daldy` |
+| f80v.40 | `ol` | `chedy` | `qotal` | `olchedy` |
+| f111v.18 | `o` | `l` | `r` | `ol` |
+
+Spacing matters, especially with single signs. On f89r2.28 IT has `o.r.ain.or`, while ZL has `o,r,ain.ar`. The readings differ on both the boundaries and the last word. The table establishes that the shape occurs. How often it should occur by chance is a separate question.
+
+**Source check.** We checked these passages, f80v.16, .24 and .31, and the spelling `qochedy` directly against the IT and ZL inputs listed in the [Palimpsest inventory](inventory.tsv). Both give `cheodal.qochedy.qokaiin` on f106r.20. IT also has `qochedy` on f111r.22. Neither input contains the literal dot-separated sequence `qo.che.dy.qochedy` within a line. The proposed split is illustrative.
+
+### Which comes first?
+
+Bread compared separate and joined forms involving `ol`. For each page and second component, it took the first occurrence of each spelling. If these were consistently instructions to make a product, we might expect the separate pieces to appear first.
+
+| Reading | Separate first | Joined first | Same record |
+|---|---:|---:|---:|
+| ZL | 8 | 20 | 3 |
+| IT | 25 | 28 | 7 |
+
+The predicted preference was absent. The readings cover the same manuscript and differ over spacing, so their counts should stay separate.
+
 **The missing corner, Anatomy, BetweenWords, Bread and Joining.** On f80v.16, `qotar dy qotal dy` repeats the same second word after two similar forms. On f80v.40, `ol chedy qotal olchedy` appears to join two pieces. Both examples were noticed before the rule was specified. Outside leaf 80 there were zero further exact `A B qotal AB` cases in 35 eligible ZL windows and 43 IT windows. Matching comparison words on spelling also reduced much of the apparent similarity between compounds and their parts.
 
-Joining separately compared neighboring signs on f57v with combinations elsewhere. The outer band stood out in the reported permutations, while the other bands did not. Few pairs qualified, several bands were examined and the transcription affects which signs count as separate. A teaching diagram remains conjecture.
+### Could we recognize a formula if we knew one was there?
+
+Joining used artificial recipe books with known ingredients, operations and products. A reader designed for the proposed rule learned from eight recipes in each book and tried to identify the direction of the operation in four more. The project notes report 100% correct direction with consistent compound spelling, 88.8% with variable spacing and corrupted signs, and 0% when finished products had arbitrary names. The reader depended heavily on how products were named. These are results on invented books, with no corresponding accuracy estimate for the manuscript.
+
+The order counts, comparisons outside leaf 80 and artificial-book results come from the original project notes. Their run packages remain unavailable here.
 
 ## Evidence still needed
 

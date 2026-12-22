@@ -6,14 +6,23 @@
 
 That’s the question driving our current work on the Voynich manuscript. We’re exploring a **mixed system** in which a name might be written phonetically, a small change to its spelling might mark a category, and a separate sign might tell the reader what to do with it. Those possibilities make different predictions about where the same signs should turn up.
 
-### A possible instruction on folio 80v
+### Could a “word” be a formula?
 
-| Line | What the transcription shows | What made us pause |
-|---|---|---|
-| 16 | `qotar dy qotal dy` | The forms `qotar` and `qotal` differ by one letter. Both are followed by `dy`. |
-| 40 | `ol chedy qotal olchedy` | Read the first two words together and you get the last word exactly. |
+Suppose a writer puts `A B` on the page when two things are separate and writes `AB` when they belong together. **The act of joining the signs could itself express the relationship.** A reader might recognize the parts of a preparation from the way its name is built, even without a separate word for “combine.”
 
-Does `qotal` tell the reader to combine two things? That gives us a concrete pattern to look for elsewhere, `A B qotal AB`. Outside leaf 80, we checked 35 eligible passages in the Zandbergen–Landini transcription (ZL) and 43 in Takahashi’s (IT). **We found no further exact matches.** These are two readings of one manuscript. Even the apparent tendency of joined forms to occur in contexts similar to their parts weakened when we compared words with similar spellings. [Read the Joining and Bread notes](december/FOLLOWUPS.md#the-rosetta-sequence-through-xix).
+Take `qochedy`. Both transcriptions record it on f106r.20. Imagine seeing `qo che dy qochedy` and reading it as “put these three pieces together.” That sequence is an invented illustration. We don’t know whether the writer divided `qochedy` into those parts.
+
+Here’s what we actually found on folio 80v. Lines 24 and 31 both contain `ol chedy`. Then line 40 ends like this.
+
+| First piece | Second piece | Intervening word | Joined form |
+|---|---|---|---|
+| `ol` | `chedy` | `qotal` | `olchedy` |
+
+The **shape** recurs. On f68v2.2 we see `dal dy sheetey daldy`. On f111v.18 we see `o l r ol`. That last example raises a lovely possibility. Could `ol`, a piece of the longer expression on f80v, itself be built from smaller pieces?
+
+The **meaning** is harder to pin down. Line 16 on f80v reads in part `qotar dy qotal dy`. The ending changes while `dy` stays put. If `qotal` specifically means “combine,” we might expect more examples of `A B qotal AB`. We found none outside leaf 80. And across pages, the separate forms didn’t reliably come first. A formula might describe what something consists of without telling anyone to make it. Ordinary spelling and word formation could also produce these patterns.
+
+[See the side-by-side examples, the order test and the artificial recipe books](december/FOLLOWUPS.md#could-a-word-be-a-formula) · [Read the wider Rosetta investigation](december/FOLLOWUPS.md#the-rosetta-sequence-through-xix)
 
 ### Five ways we’ve tested the idea
 
