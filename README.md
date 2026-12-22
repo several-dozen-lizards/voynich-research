@@ -1,5 +1,38 @@
 # Voynich research archive
 
+## Could the writing be a notation system?
+
+**Can we recognize a relationship before we know what the things being related are?** Imagine seeing `2 + 3 = 5` in a book whose language you don’t speak. With enough examples, you might work out what `+` does without knowing how the writer said “two.”
+
+That’s the question driving our current work on the Voynich manuscript. We’re exploring a **mixed system** in which a name might be written phonetically, a small change to its spelling might mark a category, and a separate sign might tell the reader what to do with it. Those possibilities make different predictions about where the same signs should turn up.
+
+### A possible instruction on folio 80v
+
+| Line | What the transcription shows | What made us pause |
+|---|---|---|
+| 16 | `qotar dy qotal dy` | The forms `qotar` and `qotal` differ by one letter. Both are followed by `dy`. |
+| 40 | `ol chedy qotal olchedy` | Read the first two words together and you get the last word exactly. |
+
+Does `qotal` tell the reader to combine two things? That gives us a concrete pattern to look for elsewhere, `A B qotal AB`. Outside leaf 80, we checked 35 eligible passages in the Zandbergen–Landini transcription (ZL) and 43 in Takahashi’s (IT). **We found no further exact matches.** These are two readings of one manuscript. Even the apparent tendency of joined forms to occur in contexts similar to their parts weakened when we compared words with similar spellings. [Read the Joining and Bread notes](december/FOLLOWUPS.md#the-rosetta-sequence-through-xix).
+
+### Five ways we’ve tested the idea
+
+The ZIP links lead to reports stored in this repository. Download and extract each ZIP, then open the HTML file. The linked notes summarize experiments whose full packages aren’t here.
+
+1. **Can a small mark carry information separately from the rest of a word?** [Phase H · The detachable q (ZIP)](december/H.zip) compared forms such as `okeedy` and `qokeedy`. Grouping them helped a small test involving pictures, while keeping track of the `q` preserved a clue about the preceding text. That leaves open whether the writer used the prefix deliberately or followed an ordinary spelling convention.
+
+2. **Does the ending of one word depend on the beginning of the next?** On f104r, `okal` precedes a word beginning with `d`, and `okar` precedes one beginning with `a`. [Phase N · At the join (ZIP)](december/N.zip) compared the same stems on the same pages. The next opening helped predict the ending. [Hiding both sides of the space](december/FOLLOWUPS.md#where-does-the-information-sit) made the advantage much smaller for some pairs.
+
+3. **Can an expression point back to something already mentioned?** [Thereto (ZIP)](december/Thereto.zip) asks whether a line ending in `ytam` might work like “to that.” In ZL, two of six such endings with a readable, uninterrupted predecessor followed `otam` or `otain`. Both came from leaf 86, and we picked those neighbors after seeing the examples. The spelling link is easier to defend than the proposed meaning.
+
+4. **What does a label name?** [Passages (ZIP)](december/Passages.zip) lets you rotate the foldout and see `otchdy otoldy` above three pointed roofs. Elsewhere, `otoldy` labels a plant fragment and may also label a container. [The last sign of the container label is disputed](december/FOLLOWUPS.md#the-rosetta-sequence-through-xix). Does the label name the object, what goes inside it, or a property they share? The [Aries and Taurus comparison](guides/studies/astrology-label-patterns-v82.md) shows how difficult it is to establish even a familiar pictured subject’s written name.
+
+5. **Can the arrangement of signs tell us how to use them?** [Axis (ZIP)](december/Axis.zip) lets you compare circles on the Rosettes foldout and follow one into the zodiac. On a different page, [the f57v study](december/FOLLOWUPS.md#the-rosetta-sequence-through-xix) asked whether neighboring signs in concentric bands form combinations familiar from ordinary text. Only the outer band stood out. Few pairs qualified, and deciding where one sign ends matters. The [diagram inventory](guides/studies/wheel-parts-v51.md) records which rings and positions we can actually compare.
+
+### What would count as stronger evidence?
+
+A proposed convention should predict what appears on other pages better than spelling, grammar or layout alone. Our [repeated-frame test](guides/studies/shared-frame-null-v69.md) found that a striking pattern could weaken under different comparisons. Our [role-recovery study](guides/studies/contextual-role-recovery-v107.md) also struggled to recover known grammatical roles in Latin. Those checks are why we’re keeping both the promising examples and the failed predictions visible. **Notation remains an open hypothesis.**
+
 ## What we’ve learned so far · December 2026
 
 **When a plant drawing interrupts a line, the first word on the other side stands out.** In Takahashi’s transcription (IT), we examined 549 breaks on herbal lines that continued a paragraph. Of the first words after those breaks, 249 contained a sign written as `k`, `t`, `p` or `f` in transcription. **Zero began with one.** Where we could follow the line one word farther, those initials returned in 36 of 405 cases (8.9%).
@@ -22,25 +55,6 @@ Phase N, Axis, Passages and Thereto are available as standalone reports in the [
 
 - **Across a space.** Knowing how the next word begins helps predict whether the previous one ends in `l` or `r`. When we hid both pieces, predicting them together gave a small improvement for some combinations, especially the four beginnings above. It barely helped with `ch` versus `sh`. (*Phases N–O*)
 - **Across a page.** Given 20 first paragraphs and 20 second paragraphs from herbal pages grouped by handwriting and language variety, shared vocabulary reunited about 3½ pairs per round, versus one by chance. Recovering the order of four passages from the same page was much harder. (*Bindery*, *Fields*)
-
-## Could the writing be a notation system?
-
-Imagine seeing `2 + 3 = 5` without knowing how the writer pronounced any of it. You might work out what the signs do by comparing many examples. We’re asking a similar question about the Voynich manuscript. **Can we recognize a relationship before we know what the things being related are?**
-
-One possibility is a mixed system. Some signs might record sounds in a name, while others mark an operation, a category or a reference to something already mentioned. A label beside a drawing and a line of instructions could share signs without using them in quite the same way.
-
-Two lines on the same page show why the idea caught our attention.
-
-| Location | Transcription | What caught our eye |
-|---|---|---|
-| f80v.16 | `qotar dy qotal dy` | The final letter of `qotar` changes from `r` to `l` while `dy` stays in place. |
-| f80v.40 | `ol chedy qotal olchedy` | The two forms before `qotal` reappear joined together after it. |
-
-If `qotal` means “combine,” we might expect to see `A B qotal AB` elsewhere. **That prediction failed.** Outside leaf 80, the [Joining study](december/FOLLOWUPS.md#the-rosetta-sequence-through-xix) reported no further exact matches in 35 eligible ZL passages or 43 IT passages. The two transcriptions cover the same manuscript.
-
-We’ve also asked whether a line ending might point back to an earlier expression (*Thereto*), and whether the concentric bands on f57v illustrate how signs fit together. Only the outer band stood out in the exploratory comparison with ordinary text. Neither observation establishes a reading.
-
-The challenge is to find a proposed convention that predicts what appears on other pages better than ordinary spelling patterns, grammar or page layout can. **Notation remains an open hypothesis.** Even the repeated label `otoldy` still lacks a secure identification.
 
 ## November 2026 archive
 

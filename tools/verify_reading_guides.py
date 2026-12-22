@@ -34,6 +34,11 @@ for r in editorial:
     if hashlib.sha256(data).hexdigest()!=r['sha256']: errors.append(r['path']+': editorial hash mismatch')
     if hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()!=r['git_blob']: errors.append(r['path']+': editorial Git identity mismatch')
 known.update(p.relative_to(root).as_posix() for p in (root/'december').glob('*.md'))
+# README links directly to report ZIPs listed in the December inventory.
+for line in (root/'december/SHA256SUMS').read_text(encoding='utf-8').splitlines():
+    _, name = line.split('  ', 1)
+    if name.endswith('.zip') and (root/'december'/name).is_file():
+        known.add('december/' + name)
 docs=[root/r['path'] for r in editorial if r['path'].endswith('.md')]+[root/'README.md',root/'GLOSSARY.md']
 for p in docs:
     for target in re.findall(r'\]\(([^)]+)\)',p.read_text(encoding='utf-8')):
