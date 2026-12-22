@@ -18,13 +18,29 @@ The other transcription (ZL) gives us a clue about what changes. Take spellings 
 
 ### Later experiments and their limits
 
-Phase N, Axis, Passages and Thereto are available as standalone reports in the [December guide](december/README.md#standalone-reports). The [follow-up notes](december/FOLLOWUPS.md) cover further work through Phase W and Rosetta XIX. Results without supporting files remain preliminary.
+Phase N, Axis, Passages and Thereto are available as standalone reports in the [December guide](december/README.md#standalone-reports). The follow-up notes cover further work through Phase W and Rosetta XIX. Results without supporting files remain preliminary.
 
 - **Across a space.** Knowing how the next word begins helps predict whether the previous one ends in `l` or `r`. When we hid both pieces, predicting them together gave a small improvement for some combinations, especially the four beginnings above. It barely helped with `ch` versus `sh`. (*Phases N–O*)
 - **Across a page.** Given 20 first paragraphs and 20 second paragraphs from herbal pages grouped by handwriting and language variety, shared vocabulary reunited about 3½ pairs per round, versus one by chance. Recovering the order of four passages from the same page was much harder. (*Bindery*, *Fields*)
-- **Across a word.** On f80v.40, the sequence `ol chedy qotal olchedy` looks like two pieces followed by their combination. Outside leaf 80 the same exact pattern with `qotal` never recurred in the eligible windows in either reading. That failed prediction matters before assigning any meaning to the word. (*Joining*)
 
-Knowing which spellings are unusual after a drawing still leaves several possibilities for what the writer might have put there without it. Even the repeated label `otoldy` still lacks a secure identification. The two transcriptions record the same manuscript, and these studies revisit many of the same pages.
+## Could the writing be a notation system?
+
+Imagine seeing `2 + 3 = 5` without knowing how the writer pronounced any of it. You might work out what the signs do by comparing many examples. We’re asking a similar question about the Voynich manuscript. **Can we recognize a relationship before we know what the things being related are?**
+
+One possibility is a mixed system. Some signs might record sounds in a name, while others mark an operation, a category or a reference to something already mentioned. A label beside a drawing and a line of instructions could share signs without using them in quite the same way.
+
+Two lines on the same page show why the idea caught our attention.
+
+| Location | Transcription | What caught our eye |
+|---|---|---|
+| f80v.16 | `qotar dy qotal dy` | The final letter of `qotar` changes from `r` to `l` while `dy` stays in place. |
+| f80v.40 | `ol chedy qotal olchedy` | The two forms before `qotal` reappear joined together after it. |
+
+If `qotal` means “combine,” we might expect to see `A B qotal AB` elsewhere. **That prediction failed.** Outside leaf 80, the [Joining study](december/FOLLOWUPS.md#the-rosetta-sequence-through-xix) reported no further exact matches in 35 eligible ZL passages or 43 IT passages. The two transcriptions cover the same manuscript.
+
+We’ve also asked whether a line ending might point back to an earlier expression (*Thereto*), and whether the concentric bands on f57v illustrate how signs fit together. Only the outer band stood out in the exploratory comparison with ordinary text. Neither observation establishes a reading.
+
+The challenge is to find a proposed convention that predicts what appears on other pages better than ordinary spelling patterns, grammar or page layout can. **Notation remains an open hypothesis.** Even the repeated label `otoldy` still lacks a secure identification.
 
 ## November 2026 archive
 
